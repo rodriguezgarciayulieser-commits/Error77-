@@ -1,0 +1,6 @@
+{
+  "name": "ConstruyeIA",
+  "description": "Aplicación offline de cálculo de materiales, presupuestos, diseño básico de habitaciones y planificación de pequeñas obras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ConstruyeIA</string>
+    <string name="app_tagline">Cálculo y planificación de obras sin conexión</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_calculators">Cálculos</string>
+    <string name="nav_projects">Proyectos</string>
+    <string name="nav_assistant">Asistente</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="disclaimer_title">Aviso importante</string>
+    <string name="disclaimer_short">Los resultados son estimaciones orientativas y dependen de dimensiones, materiales y condiciones reales de la obra.</string>
+    <string name="disclaimer_structural">Esta app no sustituye a un profesional cualificado ni realiza diseños estructurales (cimentaciones, columnas, vigas, losas, muros portantes, electricidad, gas o demoliciones).</string>
+</resources>

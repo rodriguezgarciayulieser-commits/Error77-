@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ConstruyeIA" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:statusBarColor">@color/navy_primary</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
